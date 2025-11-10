@@ -1,0 +1,4 @@
+O padrão Strategy foi a escolha ideal porque o problema central era que os algoritmos de risco precisavam ser 
+intercambiáveis em tempo de execução.
+O Strategy permite que o sistema seja configurado para usar qualquer algoritmo sem que a classe 
+que executa o cálculo precise conhecer os detalhes de implementação de cada um.

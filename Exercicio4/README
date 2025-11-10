@@ -1,0 +1,7 @@
+O Padrão de Projeto Chain of Responsibility foi a escolha ideal para o sistema de validação de documentos fiscais 
+porque cada etapa de validação possui regras específicas e independentes, que precisam ser executadas em sequência. 
+Esse padrão elimina a necessidade de estruturas condicionais extensas, permitindo que cada validador seja uma classe 
+separada e responsável apenas por sua própria lógica. A cadeia de validadores torna o sistema mais organizado, 
+flexível e fácil de estender, possibilitando adicionar ou remover novas regras sem alterar o funcionamento das demais. 
+Além disso, o encadeamento facilita o controle de falhas, rollbacks e condições especiais, mantendo o código limpo e de fácil 
+manutenção.

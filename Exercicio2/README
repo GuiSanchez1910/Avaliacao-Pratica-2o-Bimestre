@@ -1,0 +1,4 @@
+O padrão Adapter foi a escolha ideal porque o problema central era que as interfaces entre o nosso 
+sistema e o legado eram incompatíveis.
+O Adapter permite que o nosso sistema utilize a interface moderna que espera, traduzindo automaticamente os argumentos
+e as respostas  para que a classe legada possa ser utilizada sem modificações.

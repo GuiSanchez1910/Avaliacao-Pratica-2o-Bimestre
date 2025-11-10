@@ -1,0 +1,6 @@
+O Padrão de Projeto State foi a escolha ideal para modelar o sistema de controle da usina nuclear porque a lógica 
+de comportamento do reator muda drasticamente dependendo do seu estado interno atual. Este padrão resolve o problema de 
+grandes e complexas estruturas condicionais ao isolar a lógica de cada estado em sua própria classe dedicada.
+A classe principal apenas delega a responsabilidade de lidar com as condições e determinar a próxima transição 
+para o objeto de estado que ela contém. Isso torna o código organizado, garante que as regras de transição complexas 
+sejam encapsuladas e permite que o sistema seja facilmente extensível com novos estados sem modificar o código existente.
